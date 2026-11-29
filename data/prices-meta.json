@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-11-28T13:35:11.147Z",
-  "last_attempt_at": "2026-11-28T13:35:11.147Z",
+  "last_success_at": "2026-11-29T13:45:28.300Z",
+  "last_attempt_at": "2026-11-29T13:45:28.300Z",
   "status": "partial",
   "last_error": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
@@ -52,6 +52,12 @@
     }
   },
   "history": [
+    {
+      "at": "2026-11-29T13:45:28.300Z",
+      "status": "partial",
+      "offers": 4249,
+      "note": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-11-28T13:35:11.147Z",
       "status": "partial",
@@ -338,11 +344,6 @@
       "status": "partial",
       "offers": 3549,
       "note": "porkbun: fetch failed"
-    },
-    {
-      "at": "2026-10-22T10:24:42.526Z",
-      "status": "ok",
-      "offers": 3549
     }
   ]
 }
