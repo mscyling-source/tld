@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-11-23T18:36:15.998Z",
-  "last_attempt_at": "2026-11-23T18:36:15.639Z",
+  "last_success_at": "2026-11-30T19:36:53.409Z",
+  "last_attempt_at": "2026-11-30T19:36:53.118Z",
   "status": "success",
   "last_error": null,
   "counts": {
@@ -15,9 +15,7 @@
   },
   "last_changes": {
     "added": [],
-    "removed": [
-      ".xihuan"
-    ]
+    "removed": []
   },
   "history": [
     {
@@ -115,6 +113,14 @@
       "added": 0,
       "removed": 1,
       "note": "IANA version 2026112201"
+    },
+    {
+      "at": "2026-11-30T19:36:53.410Z",
+      "status": "success",
+      "total": 1435,
+      "added": 0,
+      "removed": 0,
+      "note": "IANA version 2026112901"
     }
   ]
 }
