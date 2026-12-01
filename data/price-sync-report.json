@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-11-30T16:10:14.157Z",
-  "dataset_generated_at": "2026-11-30T16:10:14.157Z",
+  "run_at": "2026-12-01T23:08:17.915Z",
+  "dataset_generated_at": "2026-12-01T23:08:17.915Z",
   "schema_version": 2,
   "totals": {
     "offers": 4250,
@@ -19,8 +19,8 @@
       "unknown": 262
     },
     "oldest_observed_at": "2026-05-12",
-    "newest_observed_at": "2026-11-30T16:10:14.157Z",
-    "previous_offers": 4249,
+    "newest_observed_at": "2026-12-01T23:08:17.915Z",
+    "previous_offers": 4250,
     "offer_count_change_pct": 0
   },
   "sources": [
@@ -30,22 +30,22 @@
       "status": "ok",
       "verification_status": "verified",
       "rows": 541,
-      "attempted": 912,
+      "attempted": 915,
       "published_rows": 541,
-      "rejected": 371,
+      "rejected": 374,
       "rejections": {
         "unknown-tld": 366,
-        "invalid-price": 5
+        "invalid-price": 8
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
-      "price_evidence_at": "2026-11-30T16:10:14.157Z",
-      "previous_price_evidence_at": "2026-11-29T13:45:28.300Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
+      "price_evidence_at": "2026-12-01T23:08:17.915Z",
+      "previous_price_evidence_at": "2026-11-30T16:10:14.157Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-11-30T16:10:14.157Z",
+      "oldest_observed_at": "2026-12-01T23:08:17.915Z",
       "error": null
     },
     {
@@ -61,15 +61,15 @@
         "unknown-tld": 194,
         "invalid-price": 4
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
-      "price_evidence_at": "2026-11-30T16:10:14.157Z",
-      "previous_price_evidence_at": "2026-11-29T13:45:28.300Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
+      "price_evidence_at": "2026-12-01T23:08:17.915Z",
+      "previous_price_evidence_at": "2026-11-30T16:10:14.157Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-11-30T16:10:14.157Z",
+      "oldest_observed_at": "2026-12-01T23:08:17.915Z",
       "error": null
     },
     {
@@ -84,15 +84,15 @@
       "rejections": {
         "unknown-tld": 95
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
-      "price_evidence_at": "2026-11-30T16:10:14.157Z",
-      "previous_price_evidence_at": "2026-11-29T13:45:28.300Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
+      "price_evidence_at": "2026-12-01T23:08:17.915Z",
+      "previous_price_evidence_at": "2026-11-30T16:10:14.157Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-11-30T16:10:14.157Z",
+      "oldest_observed_at": "2026-12-01T23:08:17.915Z",
       "error": null
     },
     {
@@ -108,15 +108,15 @@
         "unknown-tld": 16,
         "invalid-price": 1
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
-      "price_evidence_at": "2026-11-30T16:10:14.157Z",
-      "previous_price_evidence_at": "2026-11-29T13:45:28.300Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
+      "price_evidence_at": "2026-12-01T23:08:17.915Z",
+      "previous_price_evidence_at": "2026-11-30T16:10:14.157Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-11-30T16:10:14.157Z",
+      "oldest_observed_at": "2026-12-01T23:08:17.915Z",
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": "2026-11-10T12:58:16.148Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
       "last_successful_fetch_at": "2026-11-10T12:58:16.148Z",
       "price_evidence_at": "2026-11-10T12:58:16.148Z",
       "previous_price_evidence_at": "2026-11-10T12:58:16.148Z",
@@ -151,7 +151,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": null,
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
       "last_successful_fetch_at": null,
       "price_evidence_at": null,
       "previous_price_evidence_at": null,
@@ -174,12 +174,12 @@
         "unknown-tld": 44,
         "invalid-price": 4
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
       "price_evidence_at": "2026-11-30",
-      "previous_price_evidence_at": "2026-11-23",
-      "evidence_advanced": true,
+      "previous_price_evidence_at": "2026-11-30",
+      "evidence_advanced": false,
       "evidence_state": "current",
       "retained_from_previous": 0,
       "oldest_observed_at": "2026-11-09",
@@ -198,9 +198,9 @@
         "unknown-tld": 94,
         "invalid-price": 3
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
       "price_evidence_at": "2026-11-10",
       "previous_price_evidence_at": "2026-11-10",
       "evidence_advanced": false,
@@ -222,9 +222,9 @@
         "unknown-tld": 10,
         "invalid-price": 2
       },
-      "fetched_at": "2026-11-30T16:10:14.157Z",
-      "last_attempt_at": "2026-11-30T16:10:14.157Z",
-      "last_successful_fetch_at": "2026-11-30T16:10:14.157Z",
+      "fetched_at": "2026-12-01T23:08:17.915Z",
+      "last_attempt_at": "2026-12-01T23:08:17.915Z",
+      "last_successful_fetch_at": "2026-12-01T23:08:17.915Z",
       "price_evidence_at": "2026-05-12",
       "previous_price_evidence_at": "2026-05-12",
       "evidence_advanced": false,
@@ -261,7 +261,7 @@
         "dynadot",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-11-30T16:10:14.157Z",
+      "newest_evidence_at": "2026-12-01T23:08:17.915Z",
       "oldest_evidence_at": "2026-11-10",
       "evidence_state": "current"
     },
@@ -277,7 +277,7 @@
         "gandi",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-11-30T16:10:14.157Z",
+      "newest_evidence_at": "2026-12-01T23:08:17.915Z",
       "oldest_evidence_at": "2026-11-10",
       "evidence_state": "current"
     },
@@ -306,7 +306,7 @@
         "hover",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-11-30T16:10:14.157Z",
+      "newest_evidence_at": "2026-12-01T23:08:17.915Z",
       "oldest_evidence_at": "2026-11-10",
       "evidence_state": "current"
     },
@@ -348,8 +348,8 @@
       "sources": [
         "porkbun"
       ],
-      "newest_evidence_at": "2026-11-30T16:10:14.157Z",
-      "oldest_evidence_at": "2026-11-30T16:10:14.157Z",
+      "newest_evidence_at": "2026-12-01T23:08:17.915Z",
+      "oldest_evidence_at": "2026-12-01T23:08:17.915Z",
       "evidence_state": "current"
     },
     {
@@ -409,60 +409,68 @@
   ],
   "significant_changes": [
     {
-      "tld": "xyz",
-      "registrar_id": "gandi",
+      "tld": "nyc",
+      "registrar_id": "porkbun",
       "field": "register_usd",
-      "previous_usd": 17.75,
-      "current_usd": 1.99,
-      "change_pct": -88.8
+      "previous_usd": 5.66,
+      "current_usd": 26.26,
+      "change_pct": 364
+    },
+    {
+      "tld": "mx",
+      "registrar_id": "porkbun",
+      "field": "register_usd",
+      "previous_usd": 12.99,
+      "current_usd": 35.57,
+      "change_pct": 173.8
+    },
+    {
+      "tld": "blog",
+      "registrar_id": "dynadot",
+      "field": "register_usd",
+      "previous_usd": 2,
+      "current_usd": 3.5,
+      "change_pct": 75
+    },
+    {
+      "tld": "mx",
+      "registrar_id": "dynadot",
+      "field": "register_usd",
+      "previous_usd": 23.54,
+      "current_usd": 36.64,
+      "change_pct": 55.6
     },
     {
       "tld": "cloud",
-      "registrar_id": "cloudflare",
+      "registrar_id": "porkbun",
       "field": "register_usd",
-      "previous_usd": 20.2,
-      "current_usd": 9.99,
-      "change_pct": -50.5
+      "previous_usd": 2.87,
+      "current_usd": 3.88,
+      "change_pct": 35.2
     },
     {
-      "tld": "ceo",
-      "registrar_id": "cloudflare",
-      "field": "renewal_usd",
-      "previous_usd": 70.2,
-      "current_usd": 100.2,
-      "change_pct": 42.7
+      "tld": "io",
+      "registrar_id": "dynadot",
+      "field": "register_usd",
+      "previous_usd": 21.4,
+      "current_usd": 28.89,
+      "change_pct": 35
     },
     {
-      "tld": "monster",
-      "registrar_id": "cloudflare",
-      "field": "renewal_usd",
-      "previous_usd": 10.2,
-      "current_usd": 13.5,
-      "change_pct": 32.4
+      "tld": "io",
+      "registrar_id": "porkbun",
+      "field": "register_usd",
+      "previous_usd": 20.91,
+      "current_usd": 28.12,
+      "change_pct": 34.5
     },
     {
-      "tld": "lol",
-      "registrar_id": "cloudflare",
-      "field": "renewal_usd",
-      "previous_usd": 20.2,
-      "current_usd": 25.2,
+      "tld": "blog",
+      "registrar_id": "porkbun",
+      "field": "register_usd",
+      "previous_usd": 2.06,
+      "current_usd": 2.57,
       "change_pct": 24.8
-    },
-    {
-      "tld": "pics",
-      "registrar_id": "cloudflare",
-      "field": "renewal_usd",
-      "previous_usd": 20.2,
-      "current_usd": 25.2,
-      "change_pct": 24.8
-    },
-    {
-      "tld": "xyz",
-      "registrar_id": "cloudflare",
-      "field": "renewal_usd",
-      "previous_usd": 11.2,
-      "current_usd": 13.5,
-      "change_pct": 20.5
     }
   ],
   "degraded_sources": [
