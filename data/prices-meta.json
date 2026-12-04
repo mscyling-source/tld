@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-03T04:18:04.796Z",
-  "last_attempt_at": "2026-12-03T04:18:04.796Z",
+  "last_success_at": "2026-12-04T05:33:21.459Z",
+  "last_attempt_at": "2026-12-04T05:33:21.459Z",
   "status": "partial",
   "last_error": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
@@ -26,32 +26,38 @@
     "note": "1 source downloaded successfully but carries no evidence newer than 30 days (opendomaindata); 3 sources did not deliver usable data (ionos, namecheap, pikkly); no current quote exists for squarespace — their figures are historical snapshots."
   },
   "counts": {
-    "offers": 4250,
-    "tlids": 811,
+    "offers": 4253,
+    "tlids": 813,
     "registrars": 10,
-    "verified_offers": 2857,
+    "verified_offers": 2860,
     "stale_offers": 164,
-    "recent_offers": 2430,
+    "recent_offers": 2433,
     "aging_offers": 1394,
     "unknown_offers": 262,
     "by_source": {
-      "dynadot": 629,
-      "gandi": 760,
+      "dynadot": 630,
+      "gandi": 761,
       "ionos": 427,
       "porkbun": 541,
       "pikkly": 174,
-      "hover": 500,
+      "hover": 501,
       "bestdomainregistrars": 1218,
       "opendomaindata": 1
     },
     "by_verification": {
-      "verified": 2857,
+      "verified": 2860,
       "source_snapshot": 1131,
       "model_derived": 0,
       "unverified": 262
     }
   },
   "history": [
+    {
+      "at": "2026-12-04T05:33:21.459Z",
+      "status": "partial",
+      "offers": 4253,
+      "note": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-12-03T04:18:04.796Z",
       "status": "partial",
@@ -340,12 +346,6 @@
       "status": "partial",
       "offers": 3549,
       "note": "dynadot: Dynadot payload contained no usable prices"
-    },
-    {
-      "at": "2026-10-23T09:33:53.247Z",
-      "status": "partial",
-      "offers": 3549,
-      "note": "dynadot: HTTP 522 for https://www.dynadot.com/domain/prices"
     }
   ]
 }
