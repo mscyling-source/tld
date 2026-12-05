@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-04T05:33:21.459Z",
-  "last_attempt_at": "2026-12-04T05:33:21.459Z",
+  "last_success_at": "2026-12-05T13:44:09.212Z",
+  "last_attempt_at": "2026-12-05T13:44:09.212Z",
   "status": "partial",
   "last_error": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
@@ -52,6 +52,12 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-05T13:44:09.212Z",
+      "status": "partial",
+      "offers": 4253,
+      "note": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-12-04T05:33:21.459Z",
       "status": "partial",
@@ -337,12 +343,6 @@
     },
     {
       "at": "2026-10-23T11:09:35.227Z",
-      "status": "partial",
-      "offers": 3549,
-      "note": "dynadot: Dynadot payload contained no usable prices"
-    },
-    {
-      "at": "2026-10-23T10:46:27.474Z",
       "status": "partial",
       "offers": 3549,
       "note": "dynadot: Dynadot payload contained no usable prices"
