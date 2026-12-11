@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-10T20:11:05.091Z",
-  "last_attempt_at": "2026-12-10T20:11:05.091Z",
+  "last_success_at": "2026-12-11T21:23:41.559Z",
+  "last_attempt_at": "2026-12-11T21:23:41.559Z",
   "status": "partial",
   "last_error": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
@@ -27,32 +27,38 @@
     "note": "3 sources downloaded successfully but carry no evidence newer than 30 days (ionos, pikkly, opendomaindata); 1 source did not deliver usable data (namecheap); no current quote exists for ionos, squarespace — their figures are historical snapshots."
   },
   "counts": {
-    "offers": 4253,
-    "tlids": 813,
+    "offers": 4254,
+    "tlids": 814,
     "registrars": 10,
-    "verified_offers": 2860,
+    "verified_offers": 2861,
     "stale_offers": 601,
-    "recent_offers": 2433,
+    "recent_offers": 2434,
     "aging_offers": 957,
     "unknown_offers": 262,
     "by_source": {
       "dynadot": 630,
       "gandi": 761,
       "ionos": 427,
-      "porkbun": 541,
+      "porkbun": 542,
       "pikkly": 174,
       "hover": 501,
       "bestdomainregistrars": 1218,
       "opendomaindata": 1
     },
     "by_verification": {
-      "verified": 2860,
+      "verified": 2861,
       "source_snapshot": 1131,
       "model_derived": 0,
       "unverified": 262
     }
   },
   "history": [
+    {
+      "at": "2026-12-11T21:23:41.559Z",
+      "status": "partial",
+      "offers": 4254,
+      "note": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-12-10T20:11:05.091Z",
       "status": "partial",
@@ -346,11 +352,6 @@
       "status": "partial",
       "offers": 3549,
       "note": "dynadot: fetch failed | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
-    },
-    {
-      "at": "2026-10-24T12:22:35.287Z",
-      "status": "ok",
-      "offers": 3549
     }
   ]
 }
