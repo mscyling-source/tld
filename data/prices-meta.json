@@ -1,12 +1,11 @@
 {
-  "last_success_at": "2026-12-14T21:35:10.184Z",
-  "last_attempt_at": "2026-12-14T21:35:10.184Z",
+  "last_success_at": "2026-12-16T00:44:17.487Z",
+  "last_attempt_at": "2026-12-16T00:44:17.487Z",
   "status": "partial",
   "last_error": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
     "complete": false,
     "current_sources": [
-      "bestdomainregistrars",
       "dynadot",
       "gandi",
       "hover",
@@ -18,13 +17,14 @@
       "pikkly"
     ],
     "stale_sources": [
+      "bestdomainregistrars",
       "namecheap"
     ],
     "registrars_without_current_evidence": [
       "ionos",
       "squarespace"
     ],
-    "note": "3 sources downloaded successfully but carry no evidence newer than 30 days (ionos, pikkly, opendomaindata); 1 source did not deliver usable data (namecheap); no current quote exists for ionos, squarespace — their figures are historical snapshots."
+    "note": "3 sources downloaded successfully but carry no evidence newer than 30 days (ionos, pikkly, opendomaindata); 2 sources did not deliver usable data (namecheap, bestdomainregistrars); no current quote exists for ionos, squarespace — their figures are historical snapshots."
   },
   "counts": {
     "offers": 4253,
@@ -53,6 +53,12 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-16T00:44:17.487Z",
+      "status": "partial",
+      "offers": 4253,
+      "note": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-12-14T21:35:10.184Z",
       "status": "partial",
@@ -343,12 +349,6 @@
     },
     {
       "at": "2026-10-26T10:30:07.577Z",
-      "status": "partial",
-      "offers": 3549,
-      "note": "namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
-    },
-    {
-      "at": "2026-10-25T09:24:03.790Z",
       "status": "partial",
       "offers": 3549,
       "note": "namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
