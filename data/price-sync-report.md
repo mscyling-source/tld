@@ -1,7 +1,7 @@
 # Registrar price sync report
 
-- Run: `2026-12-20T10:24:02.195Z`
-- Dataset: `2026-12-20T10:24:02.195Z`
+- Run: `2026-12-21T12:19:28.028Z`
+- Dataset: `2026-12-21T12:19:28.028Z`
 - Offers: **4253** across **813** TLDs, **10** registrars (previous run: 4253, 0%)
 - Verification: Verified 2860 · Snapshot 1131 · Modelled 0 · Unverified 262
 - Freshness: Recently verified 2433 · Verification not recent 957 · Stale 601 · Unverified 262
@@ -12,28 +12,28 @@
 
 | Source | Tier | Fetch | Attempted | Parsed | Rejected | Published | Retained | Last attempt (UTC) | Last successful fetch (UTC) | Newest evidence | Previous | New evidence? | Evidence state |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| porkbun | Verified | ok | 916 | 542 | 374 | 542 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-19 10:17:58Z | yes | current |
-| dynadot | Verified | ok | 828 | 630 | 198 | 630 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-19 10:17:58Z | yes | current |
-| gandi | Verified | ok | 856 | 761 | 95 | 761 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-19 10:17:58Z | yes | current |
-| hover | Verified | ok | 517 | 500 | 17 | 500 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-19 10:17:58Z | yes | current |
-| ionos | Verified | kept-previous | 0 | 427 | 0 | 427 | 427 | 2026-12-20 10:24:02Z | 2026-11-10 12:58:16Z | 2026-11-10 12:58:16Z | 2026-11-10 12:58:16Z | no | **frozen** |
-| namecheap | Verified | kept-previous | 0 | 0 | 0 | 0 | 0 | 2026-12-20 10:24:02Z | — | — | — | no | no data |
-| bestdomainregistrars | Snapshot | ok | 2637 | 2589 | 48 | 1218 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-12-08 | 2026-12-08 | no | aging |
-| pikkly | Snapshot | ok | 3329 | 3232 | 97 | 174 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-11-10 | 2026-11-10 | no | **frozen** |
-| opendomaindata | Snapshot | ok | 605 | 593 | 12 | 1 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | 2026-05-12 | 2026-05-12 | no | **frozen** |
+| porkbun | Verified | ok | 916 | 542 | 374 | 542 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-20 10:24:02Z | yes | current |
+| dynadot | Verified | ok | 828 | 630 | 198 | 630 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-20 10:24:02Z | yes | current |
+| gandi | Verified | ok | 856 | 761 | 95 | 761 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-20 10:24:02Z | yes | current |
+| hover | Verified | ok | 517 | 500 | 17 | 500 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-20 10:24:02Z | yes | current |
+| ionos | Verified | kept-previous | 0 | 427 | 0 | 427 | 427 | 2026-12-21 12:19:28Z | 2026-11-10 12:58:16Z | 2026-11-10 12:58:16Z | 2026-11-10 12:58:16Z | no | **frozen** |
+| namecheap | Verified | kept-previous | 0 | 0 | 0 | 0 | 0 | 2026-12-21 12:19:28Z | — | — | — | no | no data |
+| bestdomainregistrars | Snapshot | ok | 2637 | 2589 | 48 | 1218 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-12-08 | 2026-12-08 | no | aging |
+| pikkly | Snapshot | ok | 3329 | 3232 | 97 | 174 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-11-10 | 2026-11-10 | no | **frozen** |
+| opendomaindata | Snapshot | ok | 605 | 593 | 12 | 1 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | 2026-05-12 | 2026-05-12 | no | **frozen** |
 
 ## Registrars
 
 | Registrar | Offers | Current | Stale | Undated | Newest evidence | Oldest evidence | Evidence state | Sources |
 |---|---|---|---|---|---|---|---|---|
 | Cloudflare Registrar (`cloudflare`) | 389 | 225 | 164 | 0 | 2026-11-30 | 2026-08-04 | aging | bestdomainregistrars, pikkly |
-| Dynadot (`dynadot`) | 634 | 630 | 4 | 0 | 2026-12-20 10:24:02Z | 2026-11-10 | current | dynadot, pikkly |
-| Gandi (`gandi`) | 767 | 762 | 5 | 0 | 2026-12-20 10:24:02Z | 2026-11-10 | current | bestdomainregistrars, gandi, pikkly |
+| Dynadot (`dynadot`) | 634 | 630 | 4 | 0 | 2026-12-21 12:19:28Z | 2026-11-10 | current | dynadot, pikkly |
+| Gandi (`gandi`) | 767 | 762 | 5 | 0 | 2026-12-21 12:19:28Z | 2026-11-10 | current | bestdomainregistrars, gandi, pikkly |
 | GoDaddy (`godaddy`) | 195 | 195 | 0 | 0 | 2026-11-23 | 2026-11-23 | aging | bestdomainregistrars |
-| Hover (`hover`) | 501 | 500 | 1 | 0 | 2026-12-20 10:24:02Z | 2026-11-10 | current | hover, pikkly |
+| Hover (`hover`) | 501 | 500 | 1 | 0 | 2026-12-21 12:19:28Z | 2026-11-10 | current | hover, pikkly |
 | IONOS (`ionos`) | 427 | 0 | 427 | 0 | 2026-11-10 12:58:16Z | 2026-11-10 12:58:16Z | **frozen** | ionos |
 | Namecheap (`namecheap`) | 274 | 274 | 0 | 0 | 2026-11-23 | 2026-11-23 | aging | bestdomainregistrars |
-| Porkbun (`porkbun`) | 542 | 542 | 0 | 0 | 2026-12-20 10:24:02Z | 2026-12-20 10:24:02Z | current | porkbun |
+| Porkbun (`porkbun`) | 542 | 542 | 0 | 0 | 2026-12-21 12:19:28Z | 2026-12-21 12:19:28Z | current | porkbun |
 | Spaceship (`spaceship`) | 262 | 262 | 0 | 0 | 2026-12-08 | 2026-12-08 | aging | bestdomainregistrars |
 | Squarespace Domains (`squarespace`) | 262 | 0 | 0 | 262 | 2026-11-11 | 2026-05-12 | no data | bestdomainregistrars, opendomaindata |
 
