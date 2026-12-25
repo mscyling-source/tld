@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-24T11:56:21.764Z",
-  "last_attempt_at": "2026-12-24T11:56:21.764Z",
+  "last_success_at": "2026-12-25T11:47:24.508Z",
+  "last_attempt_at": "2026-12-25T11:47:24.508Z",
   "status": "partial",
   "last_error": "dynadot: HTTP 403 for https://www.dynadot.com/domain/prices | ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
@@ -55,6 +55,12 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-25T11:47:24.508Z",
+      "status": "partial",
+      "offers": 4254,
+      "note": "dynadot: HTTP 403 for https://www.dynadot.com/domain/prices | ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-12-24T11:56:21.764Z",
       "status": "partial",
@@ -345,12 +351,6 @@
     },
     {
       "at": "2026-11-05T12:44:00.503Z",
-      "status": "partial",
-      "offers": 3550,
-      "note": "namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
-    },
-    {
-      "at": "2026-11-04T12:31:21.651Z",
       "status": "partial",
       "offers": 3550,
       "note": "namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
