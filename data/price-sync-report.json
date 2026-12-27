@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-26T11:16:06.429Z",
-  "dataset_generated_at": "2026-12-26T11:16:06.429Z",
+  "run_at": "2026-12-27T11:26:08.093Z",
+  "dataset_generated_at": "2026-12-27T11:26:08.093Z",
   "schema_version": 2,
   "totals": {
     "offers": 4254,
@@ -19,7 +19,7 @@
       "unknown": 262
     },
     "oldest_observed_at": "2026-05-12",
-    "newest_observed_at": "2026-12-26T11:16:06.429Z",
+    "newest_observed_at": "2026-12-27T11:26:08.093Z",
     "previous_offers": 4254,
     "offer_count_change_pct": 0
   },
@@ -37,15 +37,15 @@
         "unknown-tld": 366,
         "invalid-price": 8
       },
-      "fetched_at": "2026-12-26T11:16:06.429Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
-      "last_successful_fetch_at": "2026-12-26T11:16:06.429Z",
-      "price_evidence_at": "2026-12-26T11:16:06.429Z",
-      "previous_price_evidence_at": "2026-12-25T11:47:24.508Z",
+      "fetched_at": "2026-12-27T11:26:08.093Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
+      "last_successful_fetch_at": "2026-12-27T11:26:08.093Z",
+      "price_evidence_at": "2026-12-27T11:26:08.093Z",
+      "previous_price_evidence_at": "2026-12-26T11:16:06.429Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-12-26T11:16:06.429Z",
+      "oldest_observed_at": "2026-12-27T11:26:08.093Z",
       "error": null
     },
     {
@@ -59,7 +59,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": "2026-12-23T11:48:59.612Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
       "last_successful_fetch_at": "2026-12-23T11:48:59.612Z",
       "price_evidence_at": "2026-12-23T11:48:59.612Z",
       "previous_price_evidence_at": "2026-12-23T11:48:59.612Z",
@@ -81,15 +81,15 @@
       "rejections": {
         "unknown-tld": 95
       },
-      "fetched_at": "2026-12-26T11:16:06.429Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
-      "last_successful_fetch_at": "2026-12-26T11:16:06.429Z",
-      "price_evidence_at": "2026-12-26T11:16:06.429Z",
-      "previous_price_evidence_at": "2026-12-25T11:47:24.508Z",
+      "fetched_at": "2026-12-27T11:26:08.093Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
+      "last_successful_fetch_at": "2026-12-27T11:26:08.093Z",
+      "price_evidence_at": "2026-12-27T11:26:08.093Z",
+      "previous_price_evidence_at": "2026-12-26T11:16:06.429Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-12-26T11:16:06.429Z",
+      "oldest_observed_at": "2026-12-27T11:26:08.093Z",
       "error": null
     },
     {
@@ -105,15 +105,15 @@
         "unknown-tld": 16,
         "invalid-price": 1
       },
-      "fetched_at": "2026-12-26T11:16:06.429Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
-      "last_successful_fetch_at": "2026-12-26T11:16:06.429Z",
-      "price_evidence_at": "2026-12-26T11:16:06.429Z",
-      "previous_price_evidence_at": "2026-12-25T11:47:24.508Z",
+      "fetched_at": "2026-12-27T11:26:08.093Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
+      "last_successful_fetch_at": "2026-12-27T11:26:08.093Z",
+      "price_evidence_at": "2026-12-27T11:26:08.093Z",
+      "previous_price_evidence_at": "2026-12-26T11:16:06.429Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-12-26T11:16:06.429Z",
+      "oldest_observed_at": "2026-12-27T11:26:08.093Z",
       "error": null
     },
     {
@@ -127,7 +127,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": "2026-11-10T12:58:16.148Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
       "last_successful_fetch_at": "2026-11-10T12:58:16.148Z",
       "price_evidence_at": "2026-11-10T12:58:16.148Z",
       "previous_price_evidence_at": "2026-11-10T12:58:16.148Z",
@@ -148,7 +148,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": null,
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
       "last_successful_fetch_at": null,
       "price_evidence_at": null,
       "previous_price_evidence_at": null,
@@ -171,9 +171,9 @@
         "unknown-tld": 44,
         "invalid-price": 4
       },
-      "fetched_at": "2026-12-26T11:16:06.429Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
-      "last_successful_fetch_at": "2026-12-26T11:16:06.429Z",
+      "fetched_at": "2026-12-27T11:26:08.093Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
+      "last_successful_fetch_at": "2026-12-27T11:26:08.093Z",
       "price_evidence_at": "2026-12-17",
       "previous_price_evidence_at": "2026-12-17",
       "evidence_advanced": false,
@@ -195,11 +195,11 @@
         "unknown-tld": 93,
         "invalid-price": 3
       },
-      "fetched_at": "2026-12-26T11:16:06.429Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
-      "last_successful_fetch_at": "2026-12-26T11:16:06.429Z",
-      "price_evidence_at": "2026-12-26",
-      "previous_price_evidence_at": "2026-11-10",
+      "fetched_at": "2026-12-27T11:26:08.093Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
+      "last_successful_fetch_at": "2026-12-27T11:26:08.093Z",
+      "price_evidence_at": "2026-12-27",
+      "previous_price_evidence_at": "2026-12-26",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
@@ -219,9 +219,9 @@
         "unknown-tld": 10,
         "invalid-price": 2
       },
-      "fetched_at": "2026-12-26T11:16:06.429Z",
-      "last_attempt_at": "2026-12-26T11:16:06.429Z",
-      "last_successful_fetch_at": "2026-12-26T11:16:06.429Z",
+      "fetched_at": "2026-12-27T11:26:08.093Z",
+      "last_attempt_at": "2026-12-27T11:26:08.093Z",
+      "last_successful_fetch_at": "2026-12-27T11:26:08.093Z",
       "price_evidence_at": "2026-05-12",
       "previous_price_evidence_at": "2026-05-12",
       "evidence_advanced": false,
@@ -273,8 +273,8 @@
         "gandi",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-12-26T11:16:06.429Z",
-      "oldest_evidence_at": "2026-12-26",
+      "newest_evidence_at": "2026-12-27T11:26:08.093Z",
+      "oldest_evidence_at": "2026-12-27",
       "evidence_state": "current"
     },
     {
@@ -302,8 +302,8 @@
         "hover",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-12-26T11:16:06.429Z",
-      "oldest_evidence_at": "2026-12-26",
+      "newest_evidence_at": "2026-12-27T11:26:08.093Z",
+      "oldest_evidence_at": "2026-12-27",
       "evidence_state": "current"
     },
     {
@@ -344,8 +344,8 @@
       "sources": [
         "porkbun"
       ],
-      "newest_evidence_at": "2026-12-26T11:16:06.429Z",
-      "oldest_evidence_at": "2026-12-26T11:16:06.429Z",
+      "newest_evidence_at": "2026-12-27T11:26:08.093Z",
+      "oldest_evidence_at": "2026-12-27T11:26:08.093Z",
       "evidence_state": "current"
     },
     {
@@ -407,16 +407,7 @@
     "ionos",
     "opendomaindata"
   ],
-  "significant_changes": [
-    {
-      "tld": "xyz",
-      "registrar_id": "gandi",
-      "field": "register_usd",
-      "previous_usd": 1.99,
-      "current_usd": 17.75,
-      "change_pct": 792
-    }
-  ],
+  "significant_changes": [],
   "degraded_sources": [
     "dynadot (kept-previous)",
     "ionos (kept-previous)",
