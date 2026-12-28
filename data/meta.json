@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-21T15:56:34.342Z",
-  "last_attempt_at": "2026-12-21T15:56:34.046Z",
+  "last_success_at": "2026-12-28T17:05:50.459Z",
+  "last_attempt_at": "2026-12-28T17:05:50.031Z",
   "status": "success",
   "last_error": null,
   "counts": {
@@ -137,6 +137,14 @@
       "added": 0,
       "removed": 0,
       "note": "IANA version 2026122100"
+    },
+    {
+      "at": "2026-12-28T17:05:50.459Z",
+      "status": "success",
+      "total": 1435,
+      "added": 0,
+      "removed": 0,
+      "note": "IANA version 2026122800"
     }
   ]
 }
