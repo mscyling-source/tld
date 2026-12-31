@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-30T12:15:38.724Z",
-  "last_attempt_at": "2026-12-30T12:15:38.724Z",
+  "last_success_at": "2026-12-31T12:42:28.964Z",
+  "last_attempt_at": "2026-12-31T12:42:28.964Z",
   "status": "partial",
   "last_error": "dynadot: HTTP 403 for https://www.dynadot.com/domain/prices | ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME",
   "coverage": {
@@ -32,29 +32,35 @@
     "offers": 4255,
     "tlids": 814,
     "registrars": 10,
-    "verified_offers": 2862,
+    "verified_offers": 2821,
     "stale_offers": 1064,
-    "recent_offers": 1805,
-    "aging_offers": 1124,
+    "recent_offers": 1764,
+    "aging_offers": 1165,
     "unknown_offers": 262,
     "by_source": {
       "dynadot": 630,
-      "gandi": 762,
+      "gandi": 721,
       "ionos": 427,
       "porkbun": 543,
-      "pikkly": 175,
+      "pikkly": 216,
       "hover": 500,
       "bestdomainregistrars": 1217,
       "opendomaindata": 1
     },
     "by_verification": {
-      "verified": 2862,
-      "source_snapshot": 1131,
+      "verified": 2821,
+      "source_snapshot": 1172,
       "model_derived": 0,
       "unverified": 262
     }
   },
   "history": [
+    {
+      "at": "2026-12-31T12:42:28.964Z",
+      "status": "partial",
+      "offers": 4255,
+      "note": "dynadot: HTTP 403 for https://www.dynadot.com/domain/prices | ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
+    },
     {
       "at": "2026-12-30T12:15:38.724Z",
       "status": "partial",
@@ -348,12 +354,6 @@
       "status": "partial",
       "offers": 3553,
       "note": "ionos: IONOS price list has no __NEXT_DATA__ payload | namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
-    },
-    {
-      "at": "2026-11-10T12:58:16.148Z",
-      "status": "partial",
-      "offers": 3550,
-      "note": "namecheap: missing env: NAMECHEAP_API_USER, NAMECHEAP_API_KEY, NAMECHEAP_USERNAME"
     }
   ]
 }

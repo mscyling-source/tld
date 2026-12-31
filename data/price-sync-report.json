@@ -1,26 +1,26 @@
 {
-  "run_at": "2026-12-30T12:15:38.724Z",
-  "dataset_generated_at": "2026-12-30T12:15:38.724Z",
+  "run_at": "2026-12-31T12:42:28.964Z",
+  "dataset_generated_at": "2026-12-31T12:42:28.964Z",
   "schema_version": 2,
   "totals": {
     "offers": 4255,
     "tlids": 814,
     "registrars": 10,
     "by_verification": {
-      "verified": 2862,
-      "source_snapshot": 1131,
+      "verified": 2821,
+      "source_snapshot": 1172,
       "model_derived": 0,
       "unverified": 262
     },
     "by_freshness": {
-      "recent": 1805,
-      "aging": 1124,
+      "recent": 1764,
+      "aging": 1165,
       "stale": 1064,
       "unknown": 262
     },
     "oldest_observed_at": "2026-05-12",
-    "newest_observed_at": "2026-12-30T12:15:38.724Z",
-    "previous_offers": 4254,
+    "newest_observed_at": "2026-12-31T12:42:28.964Z",
+    "previous_offers": 4255,
     "offer_count_change_pct": 0
   },
   "sources": [
@@ -30,22 +30,22 @@
       "status": "ok",
       "verification_status": "verified",
       "rows": 543,
-      "attempted": 917,
+      "attempted": 921,
       "published_rows": 543,
-      "rejected": 374,
+      "rejected": 378,
       "rejections": {
-        "unknown-tld": 366,
+        "unknown-tld": 370,
         "invalid-price": 8
       },
-      "fetched_at": "2026-12-30T12:15:38.724Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
-      "last_successful_fetch_at": "2026-12-30T12:15:38.724Z",
-      "price_evidence_at": "2026-12-30T12:15:38.724Z",
-      "previous_price_evidence_at": "2026-12-29T13:02:52.136Z",
+      "fetched_at": "2026-12-31T12:42:28.964Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
+      "last_successful_fetch_at": "2026-12-31T12:42:28.964Z",
+      "price_evidence_at": "2026-12-31T12:42:28.964Z",
+      "previous_price_evidence_at": "2026-12-30T12:15:38.724Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-12-30T12:15:38.724Z",
+      "oldest_observed_at": "2026-12-31T12:42:28.964Z",
       "error": null
     },
     {
@@ -59,7 +59,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": "2026-12-23T11:48:59.612Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
       "last_successful_fetch_at": "2026-12-23T11:48:59.612Z",
       "price_evidence_at": "2026-12-23T11:48:59.612Z",
       "previous_price_evidence_at": "2026-12-23T11:48:59.612Z",
@@ -74,22 +74,22 @@
       "source_name": "Gandi price list",
       "status": "ok",
       "verification_status": "verified",
-      "rows": 762,
-      "attempted": 857,
-      "published_rows": 762,
-      "rejected": 95,
+      "rows": 721,
+      "attempted": 814,
+      "published_rows": 721,
+      "rejected": 93,
       "rejections": {
-        "unknown-tld": 95
+        "unknown-tld": 93
       },
-      "fetched_at": "2026-12-30T12:15:38.724Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
-      "last_successful_fetch_at": "2026-12-30T12:15:38.724Z",
-      "price_evidence_at": "2026-12-30T12:15:38.724Z",
-      "previous_price_evidence_at": "2026-12-29T13:02:52.136Z",
+      "fetched_at": "2026-12-31T12:42:28.964Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
+      "last_successful_fetch_at": "2026-12-31T12:42:28.964Z",
+      "price_evidence_at": "2026-12-31T12:42:28.964Z",
+      "previous_price_evidence_at": "2026-12-30T12:15:38.724Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-12-30T12:15:38.724Z",
+      "oldest_observed_at": "2026-12-31T12:42:28.964Z",
       "error": null
     },
     {
@@ -105,15 +105,15 @@
         "unknown-tld": 16,
         "invalid-price": 1
       },
-      "fetched_at": "2026-12-30T12:15:38.724Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
-      "last_successful_fetch_at": "2026-12-30T12:15:38.724Z",
-      "price_evidence_at": "2026-12-30T12:15:38.724Z",
-      "previous_price_evidence_at": "2026-12-29T13:02:52.136Z",
+      "fetched_at": "2026-12-31T12:42:28.964Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
+      "last_successful_fetch_at": "2026-12-31T12:42:28.964Z",
+      "price_evidence_at": "2026-12-31T12:42:28.964Z",
+      "previous_price_evidence_at": "2026-12-30T12:15:38.724Z",
       "evidence_advanced": true,
       "evidence_state": "current",
       "retained_from_previous": 0,
-      "oldest_observed_at": "2026-12-30T12:15:38.724Z",
+      "oldest_observed_at": "2026-12-31T12:42:28.964Z",
       "error": null
     },
     {
@@ -127,7 +127,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": "2026-11-10T12:58:16.148Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
       "last_successful_fetch_at": "2026-11-10T12:58:16.148Z",
       "price_evidence_at": "2026-11-10T12:58:16.148Z",
       "previous_price_evidence_at": "2026-11-10T12:58:16.148Z",
@@ -148,7 +148,7 @@
       "rejected": 0,
       "rejections": {},
       "fetched_at": null,
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
       "last_successful_fetch_at": null,
       "price_evidence_at": null,
       "previous_price_evidence_at": null,
@@ -171,9 +171,9 @@
         "unknown-tld": 44,
         "invalid-price": 4
       },
-      "fetched_at": "2026-12-30T12:15:38.724Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
-      "last_successful_fetch_at": "2026-12-30T12:15:38.724Z",
+      "fetched_at": "2026-12-31T12:42:28.964Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
+      "last_successful_fetch_at": "2026-12-31T12:42:28.964Z",
       "price_evidence_at": "2026-12-17",
       "previous_price_evidence_at": "2026-12-17",
       "evidence_advanced": false,
@@ -189,15 +189,15 @@
       "verification_status": "source_snapshot",
       "rows": 3247,
       "attempted": 3343,
-      "published_rows": 175,
+      "published_rows": 216,
       "rejected": 96,
       "rejections": {
         "unknown-tld": 93,
         "invalid-price": 3
       },
-      "fetched_at": "2026-12-30T12:15:38.724Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
-      "last_successful_fetch_at": "2026-12-30T12:15:38.724Z",
+      "fetched_at": "2026-12-31T12:42:28.964Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
+      "last_successful_fetch_at": "2026-12-31T12:42:28.964Z",
       "price_evidence_at": "2026-12-27",
       "previous_price_evidence_at": "2026-12-27",
       "evidence_advanced": false,
@@ -219,9 +219,9 @@
         "unknown-tld": 10,
         "invalid-price": 2
       },
-      "fetched_at": "2026-12-30T12:15:38.724Z",
-      "last_attempt_at": "2026-12-30T12:15:38.724Z",
-      "last_successful_fetch_at": "2026-12-30T12:15:38.724Z",
+      "fetched_at": "2026-12-31T12:42:28.964Z",
+      "last_attempt_at": "2026-12-31T12:42:28.964Z",
+      "last_successful_fetch_at": "2026-12-31T12:42:28.964Z",
       "price_evidence_at": "2026-05-12",
       "previous_price_evidence_at": "2026-05-12",
       "evidence_advanced": false,
@@ -273,7 +273,7 @@
         "gandi",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-12-30T12:15:38.724Z",
+      "newest_evidence_at": "2026-12-31T12:42:28.964Z",
       "oldest_evidence_at": "2026-12-27",
       "evidence_state": "current"
     },
@@ -302,7 +302,7 @@
         "hover",
         "pikkly"
       ],
-      "newest_evidence_at": "2026-12-30T12:15:38.724Z",
+      "newest_evidence_at": "2026-12-31T12:42:28.964Z",
       "oldest_evidence_at": "2026-12-27",
       "evidence_state": "current"
     },
@@ -344,8 +344,8 @@
       "sources": [
         "porkbun"
       ],
-      "newest_evidence_at": "2026-12-30T12:15:38.724Z",
-      "oldest_evidence_at": "2026-12-30T12:15:38.724Z",
+      "newest_evidence_at": "2026-12-31T12:42:28.964Z",
+      "oldest_evidence_at": "2026-12-31T12:42:28.964Z",
       "evidence_state": "current"
     },
     {
@@ -409,12 +409,44 @@
   ],
   "significant_changes": [
     {
-      "tld": "eu",
-      "registrar_id": "porkbun",
+      "tld": "pics",
+      "registrar_id": "gandi",
       "field": "register_usd",
-      "previous_usd": 2.98,
-      "current_usd": 3.98,
-      "change_pct": 33.6
+      "previous_usd": 1.99,
+      "current_usd": 38.38,
+      "change_pct": 1828.6
+    },
+    {
+      "tld": "pro",
+      "registrar_id": "gandi",
+      "field": "register_usd",
+      "previous_usd": 3.99,
+      "current_usd": 30.77,
+      "change_pct": 671.2
+    },
+    {
+      "tld": "alsace",
+      "registrar_id": "gandi",
+      "field": "register_usd",
+      "previous_usd": 10.99,
+      "current_usd": 53.09,
+      "change_pct": 383.1
+    },
+    {
+      "tld": "paris",
+      "registrar_id": "gandi",
+      "field": "register_usd",
+      "previous_usd": 16.99,
+      "current_usd": 52,
+      "change_pct": 206.1
+    },
+    {
+      "tld": "property",
+      "registrar_id": "gandi",
+      "field": "register_usd",
+      "previous_usd": 59.99,
+      "current_usd": 149.78,
+      "change_pct": 149.7
     }
   ],
   "degraded_sources": [
@@ -422,5 +454,5 @@
     "ionos (kept-previous)",
     "namecheap (kept-previous)"
   ],
-  "summary": "4255 offers across 814 TLDs and 10 registrars. 2862 (67%) were read directly from the registrar's own published price list; 1131 come from openly licensed dated snapshots; 0 are policy-derived; 262 cannot be dated. 1064 offers (25%) are older than 30 days and are shown as stale. Oldest evidence: 2026-05-12. Coverage: incomplete — 2 sources downloaded successfully but carry no evidence newer than 30 days (ionos, opendomaindata); 3 sources did not deliver usable data (dynadot, namecheap, bestdomainregistrars); no current quote exists for godaddy, ionos, namecheap, squarespace — their figures are historical snapshots. Sources not fully refreshed: dynadot (kept-previous), ionos (kept-previous), namecheap (kept-previous)."
+  "summary": "4255 offers across 814 TLDs and 10 registrars. 2821 (66%) were read directly from the registrar's own published price list; 1172 come from openly licensed dated snapshots; 0 are policy-derived; 262 cannot be dated. 1064 offers (25%) are older than 30 days and are shown as stale. Oldest evidence: 2026-05-12. Coverage: incomplete — 2 sources downloaded successfully but carry no evidence newer than 30 days (ionos, opendomaindata); 3 sources did not deliver usable data (dynadot, namecheap, bestdomainregistrars); no current quote exists for godaddy, ionos, namecheap, squarespace — their figures are historical snapshots. Sources not fully refreshed: dynadot (kept-previous), ionos (kept-previous), namecheap (kept-previous)."
 }
